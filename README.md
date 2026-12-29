@@ -1,29 +1,27 @@
-# Awesome Space Science [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Space Science
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Astrophysics & Astronomy Toolkits](#astrophysics-astronomy-toolkits)
+- [Astrodynamics & Orbital Mechanics](#astrodynamics-orbital-mechanics)
+- [Space Weather & Solar Physics](#space-weather-solar-physics)
+- [Astronomical Archives & Open Datasets](#astronomical-archives-open-datasets)
+  - [Sky Surveys & Catalog Archives](#sky-surveys-catalog-archives)
+  - [Solar System & Ephemeris Data](#solar-system-ephemeris-data)
+- [Visualization & Simulation Engines](#visualization-simulation-engines)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for space science, astronomy, astrophysics, orbital mechanics, space weather, astrodynamics toolkits, and open astronomical datasets.
 
 Space science encompasses computational astrophysics, orbital trajectory simulation, planetary observation data pipelines, and deep-space astronomy. By unifying open APIs, specialized Python libraries, and high-precision ephemeris engines, software developers and research scientists can model $N$-body gravitational interactions, analyze stellar spectra, and monitor solar wind telemetry. This list is intended for astrophysicists, aerospace software engineers, orbital analysts, and space data scientists.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Astrophysics & Astronomy Toolkits](#astrophysics--astronomy-toolkits)
-- [Astrodynamics & Orbital Mechanics](#astrodynamics--orbital-mechanics)
-- [Space Weather & Solar Physics](#space-weather--solar-physics)
-- [Astronomical Archives & Open Datasets](#astronomical-archives--open-datasets)
-  - [Sky Surveys & Catalog Archives](#sky-surveys--catalog-archives)
-  - [Solar System & Ephemeris Data](#solar-system--ephemeris-data)
-- [Visualization & Simulation Engines](#visualization--simulation-engines)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Astrophysics & Astronomy Toolkits
 
@@ -94,4 +92,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
