@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of resources for space science, astronomy, astrophysics, orbital mechanics, space weather, astrodynamics toolkits, and open astronomical datasets.
 
 Space science encompasses computational astrophysics, orbital trajectory simulation, planetary observation data pipelines, and deep-space astronomy. By unifying open APIs, specialized Python libraries, and high-precision ephemeris engines, software developers and research scientists can model $N$-body gravitational interactions, analyze stellar spectra, and monitor solar wind telemetry. This list is intended for astrophysicists, aerospace software engineers, orbital analysts, and space data scientists.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -79,10 +79,10 @@ Federated database portals, mission archive APIs, and deep-space catalog reposit
 
 ## Related Awesome Lists
 
-- [Awesome Biology](https://github.com/brandonhimpfen/awesome-biology) — Computational biology, bioinformatics pipelines, sequence alignment tools, and molecular network engines.
-- [Awesome Geospatial & GIS](https://github.com/brandonhimpfen/awesome-geospatial-gis) — Geographic Information Systems, spatial databases, and web mapping frameworks.
-- [Awesome Open Data](https://github.com/brandonhimpfen/awesome-open-data) — Open public datasets, scientific archives, and metadata directories.
-- [Awesome Open Source](https://github.com/brandonhimpfen/awesome-open-source) — Best practices, licensing standards, and community management frameworks for open projects.
+- [Awesome Biology](https://github.com/awelist/awesome-biology) — Computational biology, bioinformatics pipelines, sequence alignment tools, and molecular network engines.
+- [Awesome Geospatial & GIS](https://github.com/awelist/awesome-geospatial-gis) — Geographic Information Systems, spatial databases, and web mapping frameworks.
+- [Awesome Open Data](https://github.com/awelist/awesome-open-data) — Open public datasets, scientific archives, and metadata directories.
+- [Awesome Open Source](https://github.com/awelist/awesome-open-source) — Best practices, licensing standards, and community management frameworks for open projects.
 
 ## Contribute
 
